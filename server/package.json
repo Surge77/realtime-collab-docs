@@ -24,10 +24,10 @@
     "pino": "9.5.0",
     "pino-http": "10.3.0",
     "rate-limit-redis": "4.2.0",
-    "ws": "8.21.0",
+    "ws": "8.23.2",
     "y-websocket": "2.1.0",
     "yjs": "13.6.20",
-    "zod": "3.23.8"
+    "zod": "4.6.6"
   },
   "devDependencies": {
     "supertest": "7.0.0"
